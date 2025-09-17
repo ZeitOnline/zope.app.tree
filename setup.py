@@ -21,7 +21,6 @@
 """
 import os
 
-from setuptools import find_packages
 from setuptools import setup
 
 
@@ -31,7 +30,7 @@ def read(*rnames):
 
 
 setup(name='zope.app.tree',
-      version='5.0.dev0',
+      version='5.0+importlib',
       author='Zope Foundation and Contributors',
       author_email='zope-dev@zope.org',
       description='Static Tree Implementation',
@@ -62,9 +61,6 @@ setup(name='zope.app.tree',
       ],
       url='http://github.com/zopefoundation/zope.app.tree',
       license='ZPL 2.1',
-      packages=find_packages('src'),
-      package_dir={'': 'src'},
-      namespace_packages=['zope', 'zope.app'],
       python_requires='>=3.7',
       extras_require={
           'test': [
@@ -86,7 +82,6 @@ setup(name='zope.app.tree',
           ],
       },
       install_requires=[
-          'setuptools',
           'zope.container',
           'zope.component',
           'zope.interface',
